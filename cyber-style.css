@@ -1,0 +1,19 @@
+body {
+    font-family: 'Courier New', Courier, monospace; 
+    background-color: #000000;
+    color: #eeeeee;
+    margin: 0;
+    padding: 20px;
+}
+
+.container-cyber {
+    background-color: #111111; 
+    margin: 0 auto;
+    border: 1px solid #333333; 
+}
+
+.topo-cyber {
+    padding: 20px;
+    background-color: #0a0a0a;
+    border-bottom: 1px solid #222222;
+}
